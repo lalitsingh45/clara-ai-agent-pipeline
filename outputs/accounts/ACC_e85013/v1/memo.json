@@ -1,0 +1,28 @@
+{
+  "account_id": "ACC_e85013",
+  "company_name": "ABC Plumbing",
+  "business_hours": {
+    "days": "Mon-Fri",
+    "start": "9am",
+    "end": "5pm",
+    "timezone": ""
+  },
+  "office_address": "",
+  "services_supported": [
+    "maintenance",
+    "repair",
+    "Plumbing",
+    "plumbing"
+  ],
+  "emergency_definition": [
+    "customer emergency"
+  ],
+  "emergency_routing_rules": "transfer to technician",
+  "non_emergency_routing_rules": "schedule appointment",
+  "call_transfer_rules": "transfer immediately",
+  "integration_constraints": "",
+  "after_hours_flow_summary": "check emergency then transfer",
+  "office_hours_flow_summary": "collect info and route call",
+  "questions_or_unknowns": [],
+  "notes": "auto extracted"
+}

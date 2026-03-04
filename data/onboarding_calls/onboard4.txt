@@ -1,0 +1,5 @@
+QuickFix HVAC update.
+
+Emergency calls should transfer to HVAC manager.
+
+If transfer fails the assistant should collect name phone number and address.
